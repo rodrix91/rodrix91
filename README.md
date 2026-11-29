@@ -12,6 +12,14 @@ I build reproducible Python tools and browser-based reference projects focused o
 
 > **Repository access:** `stack-registry` is currently private. Its source, workflow badge, and linked CI runs require repository access, so visitors without permission cannot independently inspect that project. For public review, start with [rodrix-agent-kits](https://github.com/rodrix91/rodrix-agent-kits) or the [five-minute reviewer guide](docs/portfolio-review-guide.md). This note does not change the registry's visibility or its historical engineering evidence.
 
+## Current package versions (verified 2026-11-29)
+
+These notes record the versions present on each project's `main` branch at the time of this update. They do not change any release tags or history.
+
+- **csv-quality-report**: `main` is at 0.25.0 (released 2026-11-19). The latest public GitHub release tag remains [v0.21.0](https://github.com/rodrix91/csv-quality-report/releases/tag/v0.21.0). The historical v0.22.0 release is still missing (tracked in [issue #163](https://github.com/rodrix91/csv-quality-report/issues/163)). Unreleased work on `main` includes `--forbid-untrimmed`, `--require-when`, `--forbid-lost-zeros`, `--options-file` (and the Action `options-file` input), `--max-ahead`, and expanded `--check-digit` schemes (`nit`, `ruc`).
+- **ops-field-brief**: `main` is at 0.3.0. No GitHub release has been published yet (tracked in [issue #16](https://github.com/rodrix91/ops-field-brief/issues/16)).
+- **inventory-policy-lab**: `main` is at 0.10.0, published as [v0.10.0](https://github.com/rodrix91/inventory-policy-lab/releases/tag/v0.10.0) on 2026-10-17.
+
 ## Start here: pick a review path
 
 | If you want to assess... | Start with | What you can verify |
