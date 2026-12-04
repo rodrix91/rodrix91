@@ -1,6 +1,8 @@
 # Rodrigo Pantoja Navajas
 
-I build reproducible Python tools and browser-based reference projects focused on **data quality, operations, automation, developer experience, and clear technical communication**.
+I build reproducible Python tools and browser-based reference projects at the intersection of **business operations, supply-chain analytics, data quality and AI-enabled automation**. My portfolio emphasizes explicit assumptions, independently reproducible evidence, maintainable tools and clear technical communication.
+
+**Quick start:** [Operations case study](docs/portfolio-case-study.md) · [Five-minute technical review](docs/portfolio-review-guide.md) · [Guía en español](docs/guia-portafolio-es.md)
 
 [![CSV quality CI](https://github.com/rodrix91/csv-quality-report/actions/workflows/ci.yml/badge.svg)](https://github.com/rodrix91/csv-quality-report/actions/workflows/ci.yml)
 [![Operations CI](https://github.com/rodrix91/ops-field-brief/actions/workflows/ci.yml/badge.svg)](https://github.com/rodrix91/ops-field-brief/actions/workflows/ci.yml)
@@ -10,7 +12,7 @@ I build reproducible Python tools and browser-based reference projects focused o
 [![Profile documentation CI](https://github.com/rodrix91/rodrix91/actions/workflows/docs.yml/badge.svg)](https://github.com/rodrix91/rodrix91/actions/workflows/docs.yml)
 [![Synthetic portfolio demos](https://github.com/rodrix91/rodrix91/actions/workflows/portfolio-demos.yml/badge.svg)](https://github.com/rodrix91/rodrix91/actions/workflows/portfolio-demos.yml)
 
-> **Repository access:** `stack-registry` is currently private. Its source, workflow badge, and linked CI runs require repository access, so visitors without permission cannot independently inspect that project. For public review, start with [rodrix-agent-kits](https://github.com/rodrix91/rodrix-agent-kits) or the [five-minute reviewer guide](docs/portfolio-review-guide.md). This note does not change the registry's visibility or its historical engineering evidence.
+> **Repository access (verified 4 December 2026):** [stack-registry](https://github.com/rodrix91/stack-registry) is public, as are the other projects featured below. Reviewers can inspect their source, documentation and available workflow evidence. This observation does not change repository visibility or establish deployment or adoption.
 
 ## Start here: pick a review path
 
@@ -35,9 +37,22 @@ These are **independent, reproducible portfolio examples**. They do not imply a 
 | [csv-quality-report](https://github.com/rodrix91/csv-quality-report) | Deep CSV profiling, strict baseline rate checks and pipeline quality gates | Cross-platform regression suite, 100% line/branch coverage in the dated CI snapshot below, clean-wheel CLI tested on Linux/Windows/macOS, strict non-negative integer top-N, title/footer skip counts, max-rows and bounded parser field-size Python API limits, one-shot generator-safe missing markers, NFC-safe opt-in case-insensitive missing markers for Spanish-language exports, duplicate and non-finite historical JSON safeguards, strict ISO hours including Python 3.14, malformed-quote rejection, Excel `sep=` metadata checks, CR-only CSV support, PEP 561, cross-platform CI |
 | [ops-field-brief](https://github.com/rodrix91/ops-field-brief) | Operational completeness, proportional key integrity and counterparty checks | Cross-platform regression suite, 100% coverage in the dated CI snapshot below, strict non-negative integer top-N API limits, bounded strict CSV delimiter sniff, case-insensitive and fully quoted Excel sep hints, fail-closed ambiguous delimiter detection, installed wheel and CLI smoke-tested on Linux/Windows/macOS, NFC-safe opt-in key/group/header checks, explicit/auto stdin CR-only CSV and precise multiline error lines, executable Excel sep= sample, gzip CSV, safe Unicode Markdown, reusable GitHub Action, hashed CI tooling, PEP 561 |
 | [inventory-policy-lab](https://github.com/rodrix91/inventory-policy-lab) | Inventory policy, bounded replay, stable EOQ and forecasting for supply-chain decisions | Cross-platform regression suite, 100% coverage in the dated CI snapshot below, clean-wheel CLI verified on Linux/Windows/macOS, overflow-safe forecast means, strict positive integer backtest holdouts, type-safe custom forecasts and SES/Croston/SBA smoothing coefficients, validated backtest actuals and custom predictions, finite scalar/dynamic inventory replay levels and integer replay warmups, validated bootstrap demand and forecast-residual inputs, strict moving-average integer-window and naive/SES/Croston/SBA demand validation, coefficient-of-variation input checks, Unicode-safe ERP headers and validated monthly calendar years, accurate multiline CSV error locations, runnable Excel `sep=` demo, regional CSV separators, gzip and legacy-encoded CSV, reusable GitHub Action, CITATION.cff |
-
 | [rodrix-agent-kits](https://github.com/rodrix91/rodrix-agent-kits) | Bilingual, browser-facing agent-kit library and local finder | Automated Node tests, Astro build, accessible pages, internal-link checks, browser checks, Lighthouse smoke test; [successful `main` CI](https://github.com/rodrix91/rodrix-agent-kits/actions/runs/41166029195) |
 | [stack-registry](https://github.com/rodrix91/stack-registry) | Searchable directory of MCP servers, skills and example stacks | Offline catalog/data integrity checks, bilingual browser-only finder and filter tests, HTML-safe JSON-LD, static build verification; [successful `master` CI](https://github.com/rodrix91/stack-registry/actions/runs/41166852864) |
+
+## Recent verification (4 December 2026, UTC)
+
+The following completed runs were observed on the default branches. These are dated workflow results, not claims of current uptime, customer adoption or complete security coverage.
+
+| Project | Latest observed successful relevant run |
+|---|---|
+| CSV Quality Report | [CI, 3 Dec 2026](https://github.com/rodrix91/csv-quality-report/actions/runs/47009712945) |
+| Inventory Policy Lab | [CI, 3 Dec 2026](https://github.com/rodrix91/inventory-policy-lab/actions/runs/47122385130) |
+| Ops Field Brief | [Scheduled Engineering Audit, 1 Dec 2026](https://github.com/rodrix91/ops-field-brief/actions/runs/46567549222) |
+| Rodrix Agent Kits | [Site quality, 4 Dec 2026](https://github.com/rodrix91/rodrix-agent-kits/actions/runs/47356626174) |
+| Stack Registry | [Static site quality, 4 Dec 2026](https://github.com/rodrix91/stack-registry/actions/runs/47353378240) |
+
+The scheduled audit is distinct from the full CI matrix. Historical test counts below remain explicitly dated.
 
 ## Dated engineering evidence (31 October 2026, UTC)
 
