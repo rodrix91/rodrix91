@@ -10,7 +10,7 @@ I build reproducible Python tools and browser-based reference projects focused o
 [![Profile documentation CI](https://github.com/rodrix91/rodrix91/actions/workflows/docs.yml/badge.svg)](https://github.com/rodrix91/rodrix91/actions/workflows/docs.yml)
 [![Synthetic portfolio demos](https://github.com/rodrix91/rodrix91/actions/workflows/portfolio-demos.yml/badge.svg)](https://github.com/rodrix91/rodrix91/actions/workflows/portfolio-demos.yml)
 
-> **Repository access:** `stack-registry` is currently private. Its source, workflow badge, and linked CI runs require repository access, so visitors without permission cannot independently inspect that project. For public review, start with [rodrix-agent-kits](https://github.com/rodrix91/rodrix-agent-kits) or the [five-minute reviewer guide](docs/portfolio-review-guide.md). This note does not change the registry's visibility or its historical engineering evidence.
+> **Repository access:** `stack-registry` is public. Visitors can inspect its source, workflow badge, and linked CI runs independently. For a guided public review path, start with [rodrix-agent-kits](https://github.com/rodrix91/rodrix-agent-kits) or the [five-minute reviewer guide](docs/portfolio-review-guide.md).
 
 ## Start here: pick a review path
 
@@ -60,7 +60,9 @@ The three Python projects are intentionally complementary: profile data quality,
 
 **[Explore a reproducible supply-chain case study](docs/portfolio-case-study.md)** — three independent synthetic demos, the business questions they answer, and their verified engineering evidence. The examples do not imply a deployed customer integration.
 
-Across the three Python projects, GitHub Actions dependencies are pinned by commit SHA. Current release workflows are configured to produce SHA-256 checksums and GitHub/Sigstore provenance attestations for new wheel and source-distribution releases; these guarantees are not retroactive to older releases. `ops-field-brief` has not yet published its first GitHub release (tracked in [issue #16](https://github.com/rodrix91/ops-field-brief/issues/16)).
+Across the three Python projects, GitHub Actions dependencies are pinned by commit SHA. Current release workflows are configured to produce SHA-256 checksums and GitHub/Sigstore provenance attestations for new wheel and source-distribution releases; these guarantees are not retroactive to older releases.
+
+Current main package versions (as of 2026-12-04): `csv-quality-report` 0.26.0 (latest public tag [v0.21.0](https://github.com/rodrix91/csv-quality-report/releases/tag/v0.21.0); historical v0.22.0 tracked in [issue #163](https://github.com/rodrix91/csv-quality-report/issues/163); v0.23.0 and v0.24.0 in [issue #298](https://github.com/rodrix91/csv-quality-report/issues/298); v0.25.0 and v0.26.0 unreleased), `ops-field-brief` 0.3.0 (no GitHub release yet, tracked in [issue #16](https://github.com/rodrix91/ops-field-brief/issues/16)), `inventory-policy-lab` 0.10.0 (released as [v0.10.0](https://github.com/rodrix91/inventory-policy-lab/releases/tag/v0.10.0)).
 
 ## Explore my projects
 
