@@ -442,7 +442,12 @@ def check_links(root: Path) -> list[str]:
             problems.append(f"{source.relative_to(root)}: Markdown source escapes repository")
             continue
 
-        prose = list(_prose_lines(source.read_text(encoding="utf-8")))
+        try:
+            content = actual_source.read_text(encoding="utf-8")
+        except (OSError, UnicodeError):
+            problems.append(f"{source.relative_to(root)}: unreadable UTF-8 Markdown source")
+            continue
+        prose = list(_prose_lines(content))
         html_addresses = _html_addresses(prose)
         references: dict[str, str] = {}
         for line_number, line in prose:
@@ -572,7 +577,12 @@ def check_links(root: Path) -> list[str]:
                     problems.append(f"{label}: missing local file")
                 elif parts.fragment and target.suffix.lower() == ".md":
                     fragment = _github_lower(fragment)
-                    if fragment not in _anchors(target.read_text(encoding="utf-8")):
+                    try:
+                        anchors = _anchors(target.read_text(encoding="utf-8"))
+                    except (OSError, UnicodeError):
+                        problems.append(f"{label}: unreadable UTF-8 Markdown target")
+                        continue
+                    if fragment not in anchors:
                         problems.append(f"{label}: unknown Markdown heading #{fragment}")
     return problems
 
