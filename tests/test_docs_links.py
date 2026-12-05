@@ -73,6 +73,22 @@ class PortfolioLinkTests(unittest.TestCase):
             self.skipTest(f"Cannot create file symlinks on this platform: {error}")
         self.assertEqual(check_links(self.root), [])
 
+    def test_invalid_utf8_source_does_not_abort_other_documents(self) -> None:
+        (self.root / "README.md").write_bytes(b"\xff")
+        self.write("docs/guide.md", "[missing](absent.md)\n")
+        problems = check_links(self.root)
+        self.assertEqual(len(problems), 2, problems)
+        self.assertIn("README.md: unreadable UTF-8 Markdown source", problems[0])
+        self.assertIn("missing local file", problems[1])
+
+    def test_invalid_utf8_anchor_target_does_not_abort_other_links(self) -> None:
+        self.write("README.md", "[broken](invalid.md#heading)\n[missing](absent.md)\n")
+        (self.root / "invalid.md").write_bytes(b"\xff")
+        problems = check_links(self.root)
+        self.assertEqual(len(problems), 2, problems)
+        self.assertIn("unreadable UTF-8 Markdown target", problems[0])
+        self.assertIn("missing local file", problems[1])
+
     def test_missing_target_is_an_error(self) -> None:
         self.write("README.md", "[missing](docs/absent.md)\n")
         problems = check_links(self.root)
