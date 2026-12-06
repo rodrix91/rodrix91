@@ -12,7 +12,7 @@ I build reproducible Python tools and browser-based reference projects at the in
 [![Profile documentation CI](https://github.com/rodrix91/rodrix91/actions/workflows/docs.yml/badge.svg)](https://github.com/rodrix91/rodrix91/actions/workflows/docs.yml)
 [![Synthetic portfolio demos](https://github.com/rodrix91/rodrix91/actions/workflows/portfolio-demos.yml/badge.svg)](https://github.com/rodrix91/rodrix91/actions/workflows/portfolio-demos.yml)
 
-> **Repository access (verified 4 December 2026):** [stack-registry](https://github.com/rodrix91/stack-registry) is public, as are the other projects featured below. Reviewers can inspect their source, documentation and available workflow evidence. This observation does not change repository visibility or establish deployment or adoption.
+> **Repository access (verified 6 December 2026):** [stack-registry](https://github.com/rodrix91/stack-registry) is public, as are the other projects featured below. Reviewers can inspect their source, documentation and available workflow evidence. This observation does not change repository visibility or establish deployment or adoption.
 
 ## Start here: pick a review path
 
@@ -39,6 +39,16 @@ These are **independent, reproducible portfolio examples**. They do not imply a 
 | [inventory-policy-lab](https://github.com/rodrix91/inventory-policy-lab) | Inventory policy, bounded replay, stable EOQ and forecasting for supply-chain decisions | Cross-platform regression suite, 100% coverage in the dated CI snapshot below, clean-wheel CLI verified on Linux/Windows/macOS, overflow-safe forecast means, strict positive integer backtest holdouts, type-safe custom forecasts and SES/Croston/SBA smoothing coefficients, validated backtest actuals and custom predictions, finite scalar/dynamic inventory replay levels and integer replay warmups, validated bootstrap demand and forecast-residual inputs, strict moving-average integer-window and naive/SES/Croston/SBA demand validation, coefficient-of-variation input checks, Unicode-safe ERP headers and validated monthly calendar years, accurate multiline CSV error locations, runnable Excel `sep=` demo, regional CSV separators, gzip and legacy-encoded CSV, reusable GitHub Action, CITATION.cff |
 | [rodrix-agent-kits](https://github.com/rodrix91/rodrix-agent-kits) | Bilingual, browser-facing agent-kit library and local finder | Automated Node tests, Astro build, accessible pages, internal-link checks, browser checks, Lighthouse smoke test; [successful `main` CI](https://github.com/rodrix91/rodrix-agent-kits/actions/runs/41166029195) |
 | [stack-registry](https://github.com/rodrix91/stack-registry) | Searchable directory of MCP servers, skills and example stacks | Offline catalog/data integrity checks, bilingual browser-only finder and filter tests, HTML-safe JSON-LD, static build verification; [successful `master` CI](https://github.com/rodrix91/stack-registry/actions/runs/41166852864) |
+
+## Current package versions and pending releases (verified 6 December 2026)
+
+| Project | Main version | Latest public tag | Notes |
+|---|---|---|---|
+| [csv-quality-report](https://github.com/rodrix91/csv-quality-report) | 0.26.0 (with Unreleased `--column-sum`) | v0.21.0 | Historical v0.22.0 tracked in [issue #163](https://github.com/rodrix91/csv-quality-report/issues/163); v0.23.0 and v0.24.0 in [issue #298](https://github.com/rodrix91/csv-quality-report/issues/298); v0.25.0 and v0.26.0 unreleased |
+| [ops-field-brief](https://github.com/rodrix91/ops-field-brief) | 0.3.0 | (none) | First release pending via [issue #16](https://github.com/rodrix91/ops-field-brief/issues/16) |
+| [inventory-policy-lab](https://github.com/rodrix91/inventory-policy-lab) | 0.10.0 | v0.10.0 | Released |
+
+These notes record verified package metadata and open release-history issues. They do not claim new test counts, adoption or that releases have been published.
 
 ## Recent verification (4 December 2026, UTC)
 
