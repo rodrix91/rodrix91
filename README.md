@@ -77,6 +77,8 @@ The three Python projects are intentionally complementary: profile data quality,
 
 Across the three Python projects, GitHub Actions dependencies are pinned by commit SHA. Current release workflows are configured to produce SHA-256 checksums and GitHub/Sigstore provenance attestations for new wheel and source-distribution releases; these guarantees are not retroactive to older releases. `ops-field-brief` has not yet published its first GitHub release (tracked in [issue #16](https://github.com/rodrix91/ops-field-brief/issues/16)).
 
+**Current package versions (verified 9 December 2026):** `csv-quality-report` main is at 0.26.0 (released 2026-11-29; Unreleased adds `--column-sum` and `--allowed-values-file`), `ops-field-brief` is at 0.3.0 with no release yet (issue #16), and `inventory-policy-lab` is at released 0.10.0. For `csv-quality-report`, the latest public tag remains v0.21.0; historical v0.22.0 is tracked in [issue #163](https://github.com/rodrix91/csv-quality-report/issues/163); v0.23.0 and v0.24.0 in [issue #298](https://github.com/rodrix91/csv-quality-report/issues/298); v0.25.0 and v0.26.0 are unreleased. These notes do not claim adoption or change release status.
+
 ## Explore my projects
 
 ### [csv-quality-report](https://github.com/rodrix91/csv-quality-report)
