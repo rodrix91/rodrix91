@@ -75,7 +75,7 @@ The three Python projects are intentionally complementary: profile data quality,
 
 **[Explore a reproducible supply-chain case study](docs/portfolio-case-study.md)** — three independent synthetic demos, the business questions they answer, and their verified engineering evidence. The examples do not imply a deployed customer integration.
 
-Across the three Python projects, GitHub Actions dependencies are pinned by commit SHA. Current release workflows are configured to produce SHA-256 checksums and GitHub/Sigstore provenance attestations for new wheel and source-distribution releases; these guarantees are not retroactive to older releases. `ops-field-brief` has not yet published its first GitHub release (tracked in [issue #16](https://github.com/rodrix91/ops-field-brief/issues/16)).
+Across the three Python projects, GitHub Actions dependencies are pinned by commit SHA. Current release workflows are configured to produce SHA-256 checksums and GitHub/Sigstore provenance attestations for new wheel and source-distribution releases; these guarantees are not retroactive to older releases. As of 11 December 2026, `csv-quality-report` main is version 0.26.0 (Unreleased adds `--column-sum`, `--allowed-values-file` and Action `allowed-values-files`); the latest public tag remains v0.21.0. Historical v0.22.0 is tracked in [issue #163](https://github.com/rodrix91/csv-quality-report/issues/163); v0.23.0 and v0.24.0 in [issue #298](https://github.com/rodrix91/csv-quality-report/issues/298). `ops-field-brief` main is 0.3.0 with no release yet ([issue #16](https://github.com/rodrix91/ops-field-brief/issues/16)). `inventory-policy-lab` is released at v0.10.0.
 
 ## Explore my projects
 
