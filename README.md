@@ -14,6 +14,8 @@ I build reproducible Python tools and browser-based reference projects at the in
 
 > **Repository access (verified 4 December 2026):** [stack-registry](https://github.com/rodrix91/stack-registry) is public, as are the other projects featured below. Reviewers can inspect their source, documentation and available workflow evidence. This observation does not change repository visibility or establish deployment or adoption.
 
+**Current package versions (verified 15 December 2026):** csv-quality-report main is at 0.27.0 (CHANGELOG dated 2026-12-13; latest public tag remains v0.21.0; historical v0.22.0 tracked in [issue #163](https://github.com/rodrix91/csv-quality-report/issues/163), v0.23.0 and v0.24.0 in [issue #298](https://github.com/rodrix91/csv-quality-report/issues/298)). ops-field-brief is at 0.3.0 with no GitHub release ([issue #16](https://github.com/rodrix91/ops-field-brief/issues/16)). inventory-policy-lab is at 0.10.0 (released).
+
 ## Start here: pick a review path
 
 | If you want to assess... | Start with | What you can verify |
