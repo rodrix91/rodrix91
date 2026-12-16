@@ -75,7 +75,7 @@ The three Python projects are intentionally complementary: profile data quality,
 
 **[Explore a reproducible supply-chain case study](docs/portfolio-case-study.md)** — three independent synthetic demos, the business questions they answer, and their verified engineering evidence. The examples do not imply a deployed customer integration.
 
-Across the three Python projects, GitHub Actions dependencies are pinned by commit SHA. Current release workflows are configured to produce SHA-256 checksums and GitHub/Sigstore provenance attestations for new wheel and source-distribution releases; these guarantees are not retroactive to older releases. `ops-field-brief` has not yet published its first GitHub release (tracked in [issue #16](https://github.com/rodrix91/ops-field-brief/issues/16)).
+Across the three Python projects, GitHub Actions dependencies are pinned by commit SHA. Current release workflows are configured to produce SHA-256 checksums and GitHub/Sigstore provenance attestations for new wheel and source-distribution releases; these guarantees are not retroactive to older releases. Current main package versions (verified 16 December 2026): csv-quality-report 0.27.0 (CHANGELOG dated 2026-12-13), ops-field-brief 0.3.0, inventory-policy-lab 0.10.0 (released). Latest public csv-quality-report tag remains v0.21.0; historical v0.22.0 is tracked in [issue #163](https://github.com/rodrix91/csv-quality-report/issues/163); v0.23.0 and v0.24.0 in [issue #298](https://github.com/rodrix91/csv-quality-report/issues/298); later versions including 0.25.0, 0.26.0 and 0.27.0 remain unreleased. `ops-field-brief` has not yet published its first GitHub release (tracked in [issue #16](https://github.com/rodrix91/ops-field-brief/issues/16)).
 
 ## Explore my projects
 
@@ -138,6 +138,7 @@ These repositories preserve early coursework and are not current product work:
 
 - [datasciencecoursera](https://github.com/rodrix91/datasciencecoursera) (2020 Coursera R archive, with [option-aware matrix-cache regression tests](https://github.com/rodrix91/datasciencecoursera/pull/4) verified on Linux, Windows and macOS)
 - [ProgrammingAssignment2](https://github.com/rodrix91/ProgrammingAssignment2) (preserved R Programming assignment, now with an implemented matrix-inverse cache and [passing Linux, Windows and macOS regression checks](https://github.com/rodrix91/ProgrammingAssignment2/actions/runs/40122011625))
+
 - [datasharing](https://github.com/rodrix91/datasharing) (preserved third-party guide plus an independent, synthetic data handoff companion with [self-contained file checks](https://github.com/rodrix91/datasharing/pull/21) and [cross-platform validation](https://github.com/rodrix91/datasharing/actions/workflows/handoff.yml))
 
 ## Contact
