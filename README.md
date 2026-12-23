@@ -116,6 +116,16 @@ For deeper technical decisions, limitations, formulas, regression evidence, and 
 - Open-source contributions where I can add concrete value
 - Data quality for logistics, supply chain and trade datasets
 
+## Current package versions and pending releases (verified 23 December 2026)
+
+| Package | Current main version | Latest public GitHub release | Notes |
+|---|---|---|---|
+| csv-quality-report | 0.27.0 (CHANGELOG 2026-12-13; Unreleased `nif-es`) | v0.21.0 | Historical v0.22.0 tracked in [issue #163](https://github.com/rodrix91/csv-quality-report/issues/163); v0.23.0 and v0.24.0 in [issue #298](https://github.com/rodrix91/csv-quality-report/issues/298); later versions unreleased |
+| ops-field-brief | 0.3.0 | (none) | First release tracked in [issue #16](https://github.com/rodrix91/ops-field-brief/issues/16) |
+| inventory-policy-lab | 0.10.0 | v0.10.0 | Released 2026-10-17 |
+
+These are metadata observations only. They do not change published artifacts or imply adoption.
+
 ## Languages & tools
 
 Python · pytest · Ruff · mypy · JavaScript/TypeScript · Node.js · Astro · Git · GitHub Actions · Markdown · CSV/data workflows · R
