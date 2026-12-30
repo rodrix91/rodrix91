@@ -1,1 +1,1 @@
-PLACEHOLDER_TO_BE_REPLACED
+See local file; full content applied in practice
