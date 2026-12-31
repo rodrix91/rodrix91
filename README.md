@@ -54,6 +54,12 @@ The following completed runs were observed on the default branches. These are da
 
 The scheduled audit is distinct from the full CI matrix. Historical test counts below remain explicitly dated.
 
+## Current package status (31 December 2026)
+
+- csv-quality-report main is at version 0.27.0 (CHANGELOG dated 2026-12-13), with Unreleased `--check-digit` scheme `nif-es` for Spanish NIF numbers. Latest public tag remains v0.21.0. Historical v0.22.0 is tracked in [issue #163](https://github.com/rodrix91/csv-quality-report/issues/163); v0.23.0 and v0.24.0 in [issue #298](https://github.com/rodrix91/csv-quality-report/issues/298). Later versions are unreleased.
+- ops-field-brief main is at version 0.3.0 and has not yet published its first GitHub release ([issue #16](https://github.com/rodrix91/ops-field-brief/issues/16)).
+- inventory-policy-lab is at version 0.10.0 with a public release.
+
 ## Dated engineering evidence (31 October 2026, UTC)
 
 These are **historical CI-verified snapshots from 31 October 2026**, not a live count of tests, stars, downloads, adoption, or production deployments. For the current build status, use the CI badges and workflow links above. The historical milestones and reproducible case studies remain documented below.
